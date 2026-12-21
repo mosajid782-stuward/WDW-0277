@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopEasy - Classic Cotton T-Shirt</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 24px;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #ffffff;
+            color: #ac3535;
+        }
+
+        .page-frame {
+            max-width: 900px;
+            margin: 0 auto;
+            border: 2px solid #555555;
+            background-color: #f4f5f7;
+        }
+
+        .header {
+            background-color: #2b2d2f;
+            color: #ffffff;
+            text-align: center;
+            padding: 14px 16px;
+            margin: 14px 14px 28px 14px;
+            font-size: 20px;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+        }
+
+        .product-card {
+            width: 340px;
+            margin: 0 auto 36px auto;
+            padding: 14px;
+            background-color: #ffffff;
+            border: 1px solid #d5d9df;
+        }
+
+        .image-box {
+            width: 100%;
+            height: 170px;
+            background-color: #ffffff;
+            border-bottom: 1px solid #eef0f3;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 12px;
+            padding: 8px;
+        }
+
+        .image-box svg {
+            width: 150px;
+            height: 135px;
+        }
+
+        .product-title {
+            margin: 0 0 4px 0;
+            font-size: 13px;
+            font-weight: 700;
+            color: #111111;
+        }
+
+        .product-desc {
+            margin: 0 0 8px 0;
+            font-size: 10.5px;
+            line-height: 1.4;
+            color: #6b7280;
+        }
+
+        .price-row {
+            margin-bottom: 12px;
+            font-size: 12px;
+        }
+
+        .current-price {
+            color: #1d6fd6;
+            font-weight: 700;
+            margin-right: 6px;
+        }
+
+        .original-price {
+            color: #9ca3af;
+            text-decoration: line-through;
+            font-size: 11px;
+        }
+
+        .add-to-cart-btn {
+            display: block;
+            width: 100%;
+            height: 34px;
+            background-color: #1d6fd6;
+            color: #ffffff;
+            border: none;
+            border-radius: 3px;
+            font-size: 12px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .add-to-cart-btn:hover {
+            background-color: #1558ad;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="page-frame">
+        <header class="header">ShopEasy</header>
+
+        <main class="product-card">
+            <div class="image-box">
+                <svg viewBox="0 0 180 150" role="img" aria-label="Classic Cotton T-Shirt">
+                    <path
+                        d="M52 16 L74 16 C78 28, 102 28, 106 16 L128 16 L162 46 L142 72 L124 58 L124 138 L56 138 L56 58 L38 72 L18 46 Z"
+                        fill="#0d8a3e" />
+                </svg>
+            </div>
+
+            <h2 class="product-title">Classic Cotton T-Shirt</h2>
+            <p class="product-desc">
+                Soft, breathable cotton. Regular fit. Available in multiple colors.
+            </p>
+
+            <div class="price-row">
+                <span class="current-price">&#8377;799</span>
+                <span class="original-price">&#8377;1,199</span>
+            </div>
+
+            <button type="button" class="add-to-cart-btn">Add to Cart</button>
+        </main>
+    </div>
+</body>
+
+</html>
